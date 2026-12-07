@@ -13,3 +13,6 @@ Sistema web mobile-first para controle centralizado de estoque, registro de pedi
 - **RF02:** Registro de pedidos com baixa transacional automática.
 - **RF03:** Alertas visuais multimodais de estoque mínimo.
 - **RF04:** Fila de separação e atualização de status no depósito.
+
+## Validação e Acessibilidade (RNF04)
+- Botões otimizados com área mínima de toque de 44x44px e alertas multimodais validados.
